@@ -37,5 +37,8 @@ image-resizer-tool/
 ```
 ## 👤 Author
 
-Mohammed Riwan
+**Mohammed Riwan**  
 Python Developer Intern
+
+
+
